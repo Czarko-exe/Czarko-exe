@@ -1,22 +1,26 @@
-# Hi, I'm Cezary 👋
+## Hi, I'm Cezary 👋
 
-IT Automation Systems student at Wrocław University of Technology (3rd year).
-I build backend services and I'm moving toward embedded and industrial software.
+IT Automation Systems student at Wrocław University of Technology (3rd year). I write bare-metal C for STM32 microcontrollers and build backend services, aiming at embedded and industrial IoT.
 
-## Tech
+### Tech
+- **Embedded:** C, STM32 register-level (GPIO, timers, UART, ADC, interrupts, I2C, SPI, DMA), AVR (ATmega328P), KiCad
 - **Backend:** TypeScript, NestJS, PostgreSQL, Prisma, REST, JWT, Swagger
-- **Systems & embedded:** C, C++17, AVR (ATmega328P, register-level), KiCad
-- **Python:** OpenCV, NumPy, PyQt5
-- **Tools:** Git
+- **Other:** C++17, Python (OpenCV, NumPy, PyQt5)
+- **Tools:** Git, STM32CubeIDE, logic analyzer + PulseView
 
-## Featured
-- **DietAppAPI** – REST API for a dietitian's office (NestJS, Prisma, PostgreSQL)
-- **m,n,k-game AI** – C++17, Minimax with alpha-beta pruning
-- **Hash table dictionary** – C++, collision strategies compared
-- **YOLO compression analysis** – robustness of YOLOv8 to lossy compression
+### Featured
+- [stm32-basics](https://github.com/Czarko-exe/stm32-basics) – 22 bare-metal exercises on STM32F446RE, from GPIO to a modular SSD1306 OLED driver over SPI + DMA with a BME280 sensor over I2C
+- [DietAppAPI](https://github.com/Czarko-exe/DietAppAPI) – REST API for a dietitian's office (NestJS, Prisma, PostgreSQL)
+- [m,n,k-game AI](https://github.com/Czarko-exe/AlgorithmDesignAndAnalysis-GameSI-TicTacToe) – C++17, SFML 3, Minimax with alpha-beta pruning
+- [Hash table dictionary](https://github.com/Czarko-exe/DataStructures-HashTableDictionary) – C++, collision strategies compared
+- [YOLO compression analysis](https://github.com/Czarko-exe/YOLO-Compression-Analysis) – robustness of YOLOv8 to lossy compression
 
-## Now
-Learning STM32 / FreeRTOS and advanced SQL. Looking for an internship (backend or embedded).
+### University team projects
+- [Bazy_danych](https://github.com/Ol3k1410/Bazy_danych) – database with backend and frontend, built in a pair with work split evenly
+- [Virtual Window](https://github.com/Pogo92/ProjektGUI_VirtualWindow) – Unity room that follows the viewer's head; I built the head tracking in Python (teammate did the 3D modelling)
 
-## Contact
-czarek.ostr@gmail.com
+### Now
+Moving on to FreeRTOS on STM32 and practising advanced SQL. Looking for an internship (embedded or backend).
+
+### Contact
+[czarek.ostr@gmail.com](mailto:czarek.ostr@gmail.com) · [LinkedIn](https://www.linkedin.com/in/cezary-ostrowski)
